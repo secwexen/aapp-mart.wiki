@@ -36,11 +36,11 @@
 
 ## Key Features
 
-- 🔹 **Predictive AI Attack Paths:** Identify potential vulnerabilities before attackers exploit them.  
-- 🔹 **Multi-Agent Red Team Simulation:** Automate realistic attack scenarios using AI-driven agents.  
-- 🔹 **Risk Scoring & Reports:** Generate actionable security reports.  
-- 🔹 **MITRE ATT&CK Integration:** Map attacks against recognized frameworks.  
-- 🔹 **Extensible & Open Source:** Customize modules and integrate with your environment.  
+- **Predictive AI Attack Paths:** Identify potential vulnerabilities before attackers exploit them.  
+- **Multi-Agent Red Team Simulation:** Automate realistic attack scenarios using AI-driven agents.  
+- **Risk Scoring & Reports:** Generate actionable security reports.  
+- **MITRE ATT&CK Integration:** Map attacks against recognized frameworks.  
+- **Extensible & Open Source:** Customize modules and integrate with your environment.  
 
 ---
 

@@ -10,18 +10,18 @@
 
 ## Quick Links
 
-- [About AAPP-MART](ABOUT.md)
-- [Threat Model](docs/threat_model.md)
-- [Risk Model](docs/risk_model.md)
-- [Deployment Guide](docs/deployment.md)
-- [Full Installation Guide](docs/installation.md)
-- [Module Development](docs/modules.md)
-- [Prediction Engine Details](docs/prediction_engine.md)
-- [Examples & Quick Starts](docs/examples.md)
-- [Roadmap & Milestones](docs/roadmap.md)
-- [Contributing Guidelines](CONTRIBUTING.md)
-- [Changelog](CHANGELOG.md)
-- [Security Policy](SECURITY.md)
+- [About AAPP-MART](ABOUT.md) – Overview of the project, objectives, and key features.
+- [Threat Model](docs/threat_model.md) – Detailed description of potential threats and attacker behaviors modeled by AAPP-MART.
+- [Risk Model](docs/risk_model.md) – Methodology for scoring and analyzing attack paths and vulnerabilities.
+- [Deployment Guide](docs/deployment.md) – Instructions for setting up AAPP-MART in your environment.
+- [Full Installation Guide](docs/installation.md) – Step-by-step installation for all components and dependencies.
+- [Module Development](docs/modules.md) – Guide for creating and integrating custom modules.
+- [Prediction Engine Details](docs/prediction_engine.md) – In-depth technical explanation of the AI attack path prediction system.
+- [Examples & Quick Starts](docs/examples.md) – Sample scenarios and quick-start instructions to get hands-on experience.
+- [Roadmap & Milestones](docs/roadmap.md) – Planned features, future development phases, and project timeline.
+- [Contributing Guidelines](CONTRIBUTING.md) – How to contribute, coding standards, and PR workflow.
+- [Changelog](CHANGELOG.md) – Record of releases, updates, and significant changes.
+- [Security Policy](SECURITY.md) – Procedures for responsible vulnerability disclosure and secure reporting.
 
 ---
 

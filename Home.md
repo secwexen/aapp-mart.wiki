@@ -19,6 +19,7 @@
 
 ---
 
+## Current Project Status
 
 Core orchestration: Under development  
 Public API: Experimental  
@@ -28,11 +29,11 @@ Production readiness: Not yet production-ready
 
 ## Key Features
 
-- **Predictive AI Attack Paths:** Identify potential vulnerabilities before attackers exploit them.  
-- **Multi-Agent Red Team Simulation:** Automate realistic attack scenarios using AI-driven agents.  
-- **Risk Scoring & Reports:** Generate actionable security reports.  
-- **MITRE ATT&CK Integration:** Map attacks against recognized frameworks.  
-- **Extensible & Open Source:** Customize modules and integrate with your environment.  
+- Predictive attack path modeling engine
+- Multi-agent orchestration framework
+- Risk scoring and reporting subsystem
+- MITRE ATT&CK mapping support
+- Extensible modular architecture
 
 ---
 

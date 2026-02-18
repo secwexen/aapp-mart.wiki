@@ -1,7 +1,3 @@
-<p align="center">
-<img src="https://raw.githubusercontent.com/secwexen/aapp-mart/main/assets/images/aapp-mart-logo.png" width="250" alt="aapp-mart-logo">
-</p>
-
 # Welcome to the AAPP-MART Wiki
 
 **AAPP-MART: Autonomous AI Red Team Security Engine** is an advanced AI-driven offensive security platform designed to **predict attack paths, simulate multi-agent red team operations, and automate penetration testing**. This wiki provides step-by-step documentation, guides, examples, and best practices to help you **quickly set up, use, and master AAPP-MART for authorized security testing and defensive research**.

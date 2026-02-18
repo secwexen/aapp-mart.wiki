@@ -31,9 +31,8 @@
 
 ## Contributing & Community
 
-- Submit issues or feature requests on [GitHub Issues](https://github.com/secwexen/aapp-mart/issues).
-- Discuss ideas and improvements in [GitHub Discussions](https://github.com/secwexen/aapp-mart/discussions).
-- Follow contribution guidelines in [CONTRIBUTING.md](https://github.com/secwexen/aapp-mart/blob/main/CONTRIBUTING.md).
+- See [GitHub Discussions](https://github.com/secwexen/aapp-mart/discussions) for contribution workflow.
+- See [CONTRIBUTING.md](https://github.com/secwexen/aapp-mart/blob/main/CONTRIBUTING.md) for contribution workflow.
 
 ---
 

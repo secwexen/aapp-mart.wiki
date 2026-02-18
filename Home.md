@@ -60,8 +60,3 @@ Track all updates, bug fixes, and new features in the [Changelog](https://github
 > Unauthorized use against systems, networks, or applications without explicit permission is prohibited and may be illegal.
 
 Refer to the [Security Policy](https://github.com/secwexen/aapp-mart/blob/main/SECURITY.md) for guidelines on responsible disclosure and ethical use.
-
----
-
-**License:** Apache-2.0 | **Maintained by [secwexen](https://github.com/secwexen)**
-

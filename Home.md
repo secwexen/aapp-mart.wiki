@@ -19,6 +19,12 @@
 
 ---
 
+Core orchestration: Under development  
+Public API: Experimental  
+Production readiness: Not yet production-ready
+
+---
+
 ## Key Features
 
 - **Predictive AI Attack Paths:** Identify potential vulnerabilities before attackers exploit them.  

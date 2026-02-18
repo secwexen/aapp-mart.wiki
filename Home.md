@@ -19,6 +19,7 @@
 
 ---
 
+
 Core orchestration: Under development  
 Public API: Experimental  
 Production readiness: Not yet production-ready
@@ -35,10 +36,10 @@ Production readiness: Not yet production-ready
 
 ---
 
-## Contributing & Community
+## Contributing
 
-- See [GitHub Discussions](https://github.com/secwexen/aapp-mart/discussions) for contribution workflow.
-- See [CONTRIBUTING.md](https://github.com/secwexen/aapp-mart/blob/main/CONTRIBUTING.md) for contribution workflow.
+- See [CONTRIBUTING.md](https://github.com/secwexen/aapp-mart/blob/main/CONTRIBUTING.md) for contribution guidelines and PR workflow.
+- Use [GitHub Discussions](https://github.com/secwexen/aapp-mart/discussions) for design proposals and technical discussions.
 
 ---
 

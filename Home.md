@@ -23,14 +23,6 @@ The system combines AI-based attack path modeling with a multi-agent orchestrati
 
 ---
 
-## Current Project Status
-
-Core orchestration: Under development  
-Public API: Experimental  
-Production readiness: Not yet production-ready
-
----
-
 ## Key Features
 
 - Predictive attack path modeling engine
@@ -38,19 +30,6 @@ Production readiness: Not yet production-ready
 - Risk scoring and reporting subsystem
 - MITRE ATT&CK mapping support
 - Extensible modular architecture
-
----
-
-## Contributing
-
-- See [CONTRIBUTING.md](https://github.com/secwexen/aapp-mart/blob/main/CONTRIBUTING.md) for contribution guidelines and PR workflow.
-- Use [GitHub Discussions](https://github.com/secwexen/aapp-mart/discussions) for design proposals and technical discussions.
-
----
-
-## Changelog & Updates
-
-Track all updates, bug fixes, and new features in the [Changelog](https://github.com/secwexen/aapp-mart/blob/main/CHANGELOG.md).
 
 ---
 

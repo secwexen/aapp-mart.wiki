@@ -1,4 +1,4 @@
-**AAPP‑MART is an experimental security research framework distributed under the Apache‑2.0 License.**
+**Copyright © 2026 secwexen. AAPP‑MART is an experimental security research framework distributed under the Apache‑2.0 License.**
 
 Maintained by **[secwexen](https://github.com/secwexen)**.  
 Source code, issue tracking, and discussions are available in the main repository: **https://github.com/secwexen/aapp-mart**

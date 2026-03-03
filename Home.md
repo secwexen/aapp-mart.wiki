@@ -6,8 +6,6 @@ AAPP-MART is an autonomous attack path prediction and simulation framework desig
 
 The system combines AI-based attack path modeling with a multi-agent orchestration layer to simulate adversarial behavior and evaluate potential risk exposure.
 
----
-
 ## Quick Links
 
 - [Threat Model](https://github.com/secwexen/aapp-mart/blob/main/docs/threat_model.md) – Detailed description of potential threats and attacker behaviors modeled by AAPP-MART.
@@ -21,8 +19,6 @@ The system combines AI-based attack path modeling with a multi-agent orchestrati
 - [Changelog](https://github.com/secwexen/aapp-mart/blob/main/CHANGELOG.md) – Record of releases, updates, and significant changes.
 - [Security Policy](https://github.com/secwexen/aapp-mart/blob/main/SECURITY.md) – Procedures for responsible vulnerability disclosure and secure reporting.
 
----
-
 ## Key Features
 
 - Predictive attack path modeling engine
@@ -30,8 +26,6 @@ The system combines AI-based attack path modeling with a multi-agent orchestrati
 - Risk scoring and reporting subsystem
 - MITRE ATT&CK mapping support
 - Extensible modular architecture
-
----
 
 ## Security & Responsible Usage
 

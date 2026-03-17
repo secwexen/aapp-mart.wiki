@@ -29,7 +29,7 @@ The system combines AI-based attack path modeling with a multi-agent orchestrati
 
 ## Security & Responsible Usage
 
-> **Important:** AAPP-MART is intended **strictly for authorized security testing and defensive research**.
-> Unauthorized use against systems, networks, or applications without explicit permission is prohibited and may be illegal.
+**Important:** AAPP-MART is intended **strictly for authorized security testing and defensive research**.
+Unauthorized use against systems, networks, or applications without explicit permission is prohibited and may be illegal.
 
 Refer to the [Security Policy](https://github.com/secwexen/aapp-mart/blob/main/SECURITY.md) for guidelines on responsible disclosure and ethical use.

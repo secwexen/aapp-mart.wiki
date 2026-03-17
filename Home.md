@@ -1,8 +1,8 @@
 # Welcome to the AAPP-MART Wiki
 
-Autonomous Attack Path Prediction & Multi-Agent Red Team Simulation Engine
+## AAPP-MART | AI-Autonomous Attack Path Prediction & Multi‑Agent Red Team Simulation Engine
 
-AAPP-MART is an autonomous attack path prediction and simulation framework designed for defensive security validation and controlled research environments. 
+AAPP-MART is an AI-Autonomous Attack Path Prediction & Multi‑Agent Red Team Simulation Engine designed for defensive security validation and controlled research environments. 
 
 The system combines AI-based attack path modeling with a multi-agent orchestration layer to simulate adversarial behavior and evaluate potential risk exposure.
 

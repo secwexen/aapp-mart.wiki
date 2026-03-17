@@ -8,16 +8,22 @@ The system combines AI-based attack path modeling with a multi-agent orchestrati
 
 ## Quick Links
 
-- [Threat Model](https://github.com/secwexen/aapp-mart/blob/main/docs/threat_model.md) – Detailed description of potential threats and attacker behaviors modeled by AAPP-MART.
-- [Risk Model](https://github.com/secwexen/aapp-mart/blob/main/docs/risk_model.md) – Methodology for scoring and analyzing attack paths and vulnerabilities.
-- [Deployment Guide](https://github.com/secwexen/aapp-mart/blob/main/docs/deployment.md) – Instructions for setting up AAPP-MART in your environment.
-- [Full Installation Guide](https://github.com/secwexen/aapp-mart/blob/main/docs/installation.md) – Step-by-step installation for all components and dependencies.
-- [Prediction Engine Details](https://github.com/secwexen/aapp-mart/blob/main/docs/prediction_engine.md) – In-depth technical explanation of the AI attack path prediction system.
-- [Examples & Quick Starts](https://github.com/secwexen/aapp-mart/blob/main/docs/examples.md) – Sample scenarios and quick-start instructions to get hands-on experience.
-- [Roadmap & Milestones](https://github.com/secwexen/aapp-mart/blob/main/docs/roadmap.md) – Planned features, future development phases, and project timeline.
-- [Contributing Guidelines](https://github.com/secwexen/aapp-mart/blob/main/CONTRIBUTING.md) – How to contribute, coding standards, and PR workflow.
-- [Changelog](https://github.com/secwexen/aapp-mart/blob/main/CHANGELOG.md) – Record of releases, updates, and significant changes.
-- [Security Policy](https://github.com/secwexen/aapp-mart/blob/main/SECURITY.md) – Procedures for responsible vulnerability disclosure and secure reporting.
+- [Research Foundations](docs/research.md)
+- [System Components](docs/components.md)
+- [AI Red-Team API Reference](docs/api_reference.md)
+- [Threat Modeling & Attack Path Prediction](docs/threat_model.md)
+- [Risk Model](docs/risk_model.md)
+- [Deployment Guide](docs/deployment.md)
+- [Full Installation Guide](docs/installation.md)
+- [Module Development](docs/modules.md)
+- [ML-Based Attack Path Prediction Engine Details](docs/prediction_engine.md)
+- [Benchmark & Performance Evaluation](docs/benchmark.md)
+- [Quick Start](docs/quickstart.md)
+- [Examples](docs/examples.md)
+- [Roadmap & Milestones](docs/roadmap.md)
+- [Contributing Guidelines](CONTRIBUTING.md)
+- [Changelog](CHANGELOG.md)
+- [Security Policy](SECURITY.md)
 
 ## Key Features
 

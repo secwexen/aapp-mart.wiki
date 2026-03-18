@@ -1,5 +1,4 @@
 # AAPP-MART Wiki
 
-## Overview
-- Home
-- Architecture Overview
+## Architecture
+- AI-Powered Attack Simulation Architecture

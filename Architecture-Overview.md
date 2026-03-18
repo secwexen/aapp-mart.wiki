@@ -1,7 +1,15 @@
-## Architecture Overview
+# Architecture Overview
 
-AAPP‑MART is built on a modular, layered architecture designed to model adversarial behavior, predict attack paths, and orchestrate multi‑agent simulations in a scalable and extensible way. The system processes environmental data to construct an attack‑graph representation of the environment, which is then analyzed by the AI‑driven prediction engine to identify likely attacker movements and potential compromise routes.
+AAPP-MART is built on a modular, layered architecture designed to simulate adversarial behavior, predict attack paths, and enable scalable AI-driven red team automation.
 
-A multi‑agent orchestration layer executes simulated adversarial actions across this graph, enabling realistic red‑team behavior modeling and scenario‑based evaluations. Each agent operates autonomously, following defined objectives, constraints, and MITRE ATT&CK‑aligned techniques to emulate real‑world attacker strategies.
+At its core, the platform ingests environmental data (infrastructure, identity, and network context) and constructs a dynamic attack graph representing all possible attacker movement paths across the system.
 
-The risk evaluation subsystem correlates simulation outcomes with vulnerability data, scoring each attack path based on impact, likelihood, and environmental context. This modular design allows components to be independently extended, replaced, or integrated into existing security workflows, making AAPP‑MART suitable for both research environments and enterprise‑grade defensive validation.
+An AI-powered attack path prediction engine analyzes this graph to identify high-probability attack chains, privilege escalation opportunities, and lateral movement scenarios commonly used in real-world cyber attacks.
+
+On top of this, a multi-agent orchestration layer simulates autonomous attacker behavior. Each agent operates independently, executing MITRE ATT&CK-aligned techniques based on defined goals, constraints, and environmental conditions—closely mimicking real adversarial strategies.
+
+The system continuously evaluates simulation outcomes through a risk scoring engine, which ranks attack paths based on likelihood, impact, and contextual exposure. This enables security teams to prioritize the most critical risks and validate their defensive posture.
+
+Thanks to its modular design, each component—attack graph engine, AI prediction layer, agent system, and risk engine—can be independently extended, replaced, or integrated into existing security pipelines.
+
+This architecture makes AAPP-MART suitable for both advanced security research and enterprise-grade continuous security validation.

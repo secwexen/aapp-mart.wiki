@@ -1,4 +1,4 @@
-**Copyright © 2026 secwexen. AAPP-MART | AI-Autonomous Attack Path Prediction & Multi‑Agent Red Team Simulation Engine is licensed under the Apache‑2.0 License.**
+**Copyright © 2026 secwexen. AAPP-MART is licensed under the Apache‑2.0 License.**
 
 Maintained by **[secwexen](https://github.com/secwexen)**.  
 Source code, issue tracking, and discussions are available in the main repository: **https://github.com/secwexen/aapp-mart**

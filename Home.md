@@ -2,7 +2,19 @@
 
 ## AI-Autonomous Attack Path Prediction & Multi‑Agent Red Team Simulation Engine
 
-AAPP-MART is an AI-autonomous attack path prediction and multi-agent red team simulation engine platform designed to help security teams proactively identify, validate, and mitigate potential attack vectors before real adversaries exploit them.
+**AAPP‑MART | AI‑Autonomous Attack Path Prediction & Multi‑Agent Red Team Simulation Engine** is an open‑source Python security engine designed for offensive security research, adversarial modeling, and automated risk assessment. It combines AI‑powered attack‑path prediction with autonomous multi‑agent red‑team simulation to model how real attackers navigate an environment and to reveal actionable, data‑driven security insights.
+
+Unlike traditional static vulnerability scanners or manual penetration testing, AAPP‑MART uses predictive analytics, graph‑based threat modeling, and autonomous adversarial behavior to deliver continuous and realistic security evaluation. Its architecture helps defenders anticipate attack strategies, validate defensive controls, and understand real‑world risk through repeatable, scalable, and intelligence‑driven simulations.
+
+## Overview
+
+Modern infrastructures are too dynamic and interconnected for traditional security testing to keep pace. 
+Static scanners and predefined BAS playbooks often fail to capture how real attackers move across complex environments. 
+
+AAPP‑MART addresses this gap by combining predictive AI, AI-driven threat modeling, cyber attack surface prediction, 
+and autonomous adversarial simulation to evaluate an environment’s real exposure. The engine models attacker behavior, 
+forecasts potential attack paths, and simulates multi-agent adversarial activity to provide proactive, 
+intelligence-driven insights into organizational security posture.
 
 ## What is AAPP-MART?
 

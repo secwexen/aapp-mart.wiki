@@ -107,6 +107,13 @@ See the full setup guide:
 - [docs/installation.md](https://github.com/secwexen/aapp-mart/blob/main/docs/installation.md)
 - [docs/quickstart.md](https://github.com/secwexen/aapp-mart/blob/main/docs/quickstart.md)
 
+## Target Users
+
+- CISOs, InfoSec managers, and executive stakeholders seeking actionable security intelligence  
+- Security, engineering, and risk teams aiming to proactively assess and improve cyber resilience  
+- Internal/External red, blue, and purple teams requiring realistic, repeatable adversary emulation  
+- Organizations subject to regulatory or compliance mandates (MITRE ATT&CK, NIST, CIS, PCI DSS, ISO 27001, etc.)
+
 ## Documentation
 
 - Research Foundations

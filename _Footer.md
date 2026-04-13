@@ -1,4 +1,4 @@
-**Copyright © 2026 secwexen. AAPP-MART is licensed under the Apache‑2.0 License.**
+**Copyright © 2026 secwexen. aapp-mart is licensed under the Apache‑2.0 License.**
 
 Maintained by **[secwexen](https://github.com/secwexen)**.  
 Official Website: **https://secwexen.github.io/aapp-mart/**  

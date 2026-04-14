@@ -8,3 +8,7 @@
 ## Architecture
 
 - AI-Powered Attack Simulation Architecture
+
+## Appendices
+
+- External References

@@ -1,9 +1,8 @@
 # AAPP-MART Wiki
 
-## Overview
+## Main Content
 
-- Introduction
-- Use Cases
+- Overview
 
 ## Architecture
 

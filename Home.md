@@ -146,13 +146,3 @@ Copyright © 2026 secwexen.
 
 This project is licensed under the Apache License, Version 2.0.  
 See the [LICENSE](https://github.com/secwexen/aapp-mart/blob/main/LICENSE) file for full details.  
-
-## External References
-
-- MITRE ATT&CK Framework — https://attack.mitre.org  
-- NIST Cybersecurity Framework — https://www.nist.gov/cyberframework  
-- Offensive Security — https://www.offensive-security.com  
-- CIS Benchmarks — https://www.cisecurity.org/cis-benchmarks  
-- SANS Institute — https://www.sans.org  
-- OWASP Security Projects — https://owasp.org  
-- Microsoft Security Research — https://www.microsoft.com/en-us/security/blog/

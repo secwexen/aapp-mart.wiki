@@ -63,7 +63,7 @@ pip install -r requirements.txt
 pip install -r dev-requirements.txt
 ```
 
-For full details, refer to the [Quick Start](docs/guides/quickstart.md) file.
+For full details, refer to the [Quick Start](https://github.com/secwexen/aapp-mart/blob/main/docs/guides/quickstart.md) file.
 
 ## Contributing
 

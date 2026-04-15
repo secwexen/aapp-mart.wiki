@@ -8,28 +8,6 @@ Unlike traditional static vulnerability scanners or manual penetration testing, 
 
 The system generates structured attack-path reports, MITRE ATT&CK-mapped insights, and risk scoring outputs to support SOC operations, detection engineering, and continuous security improvement.
 
-## What is AAPP-MART?
-
-AAPP-MART simulates real-world cyber attacks using autonomous agents that mimic adversarial behavior across complex environments. By combining machine learning-based attack path prediction with multi-agent orchestration, the system provides deep visibility into how attackers can move laterally, escalate privileges, and compromise critical assets.
-
-## Key Use Cases
-
-### 1. Red Team Automation
-
-Simulate advanced persistent threats (APT) without manual intervention.
-
-### 2. Attack Path Discovery
-
-Identify hidden attack chains across systems, identities, and networks.
-
-### 3. Security Posture Validation
-
-Continuously evaluate how resilient your environment is against evolving threats.
-
-### 4. Cyber Range & Training
-
-Create realistic adversarial scenarios for training security teams.
-
 ## How It Works
 
 AAPP-MART operates through a multi-layer architecture:
@@ -54,14 +32,6 @@ AAPP-MART operates through a multi-layer architecture:
 
    - Evaluates impact and likelihood of attack paths
 
-## Core Features
-
-- AI-based attack path prediction
-- Multi-agent adversarial simulation
-- MITRE ATT&CK mapping
-- Risk scoring and reporting
-- Modular and extensible architecture
-
 ## Architecture Overview
 
 AAPP-MART consists of the following core components:
@@ -76,21 +46,24 @@ These components interact in a feedback loop to continuously refine attack strat
 
 ## Quick Start
 
-See the full setup guide:
+```bash
+# Clone repository
+git clone https://github.com/secwexen/aapp-mart.git
+cd aapp-mart
 
-- [docs/installation.md](https://github.com/secwexen/aapp-mart/blob/main/docs/installation.md)
-- [docs/quickstart.md](https://github.com/secwexen/aapp-mart/blob/main/docs/quickstart.md)
+# Create virtual environment
+python -m venv venv
+source venv/bin/activate  # Linux/Mac
+venv\Scripts\activate     # Windows
 
-## Security & Responsible Usage
+# Install dependencies
+pip install -r requirements.txt
 
-AAPP-MART is intended strictly for authorized security testing and research purposes. Unauthorized use is prohibited.
+# Install dev dependencies
+pip install -r dev-requirements.txt
+```
 
-## Roadmap
-
-- Enhanced agent intelligence
-- Reinforcement learning integration
-- Real-time attack simulation
-- Cloud-native deployment
+For full details, refer to the [Quick Start](docs/guides/quickstart.md) file.
 
 ## Contributing
 

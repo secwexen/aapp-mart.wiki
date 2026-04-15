@@ -8,30 +8,9 @@ Unlike traditional static vulnerability scanners or manual penetration testing, 
 
 The system generates structured attack-path reports, MITRE ATT&CK-mapped insights, and risk scoring outputs to support SOC operations, detection engineering, and continuous security improvement.
 
-## Overview
-
-Modern infrastructures are too dynamic and interconnected for traditional security testing to keep pace. 
-Static scanners and predefined BAS playbooks often fail to capture how real attackers move across complex environments. 
-
-AAPP‑MART addresses this gap by combining predictive AI, AI-driven threat modeling, cyber attack surface prediction, 
-and autonomous adversarial simulation to evaluate an environment’s real exposure. The engine models attacker behavior, 
-forecasts potential attack paths, and simulates multi-agent adversarial activity to provide proactive, 
-intelligence-driven insights into organizational security posture.
-
 ## What is AAPP-MART?
 
 AAPP-MART simulates real-world cyber attacks using autonomous agents that mimic adversarial behavior across complex environments. By combining machine learning-based attack path prediction with multi-agent orchestration, the system provides deep visibility into how attackers can move laterally, escalate privileges, and compromise critical assets.
-
-## Why It Matters
-
-Modern infrastructures are too complex for manual security validation. Traditional tools fail to model dynamic attacker behavior.
-
-AAPP-MART enables:
-
-- Continuous security validation
-- Automated red teaming
-- AI-driven threat modeling
-- Proactive risk discovery
 
 ## Key Use Cases
 
@@ -95,35 +74,12 @@ AAPP-MART consists of the following core components:
 
 These components interact in a feedback loop to continuously refine attack strategies and risk assessments.
 
-## Example Output
-
-- Ranked attack paths
-- Risk scores (likelihood × impact)
-- MITRE ATT&CK technique mapping
-- Recommended mitigations
-
 ## Quick Start
 
 See the full setup guide:
 
 - [docs/installation.md](https://github.com/secwexen/aapp-mart/blob/main/docs/installation.md)
 - [docs/quickstart.md](https://github.com/secwexen/aapp-mart/blob/main/docs/quickstart.md)
-
-## Target Users
-
-- CISOs, InfoSec managers, and executive stakeholders seeking actionable security intelligence  
-- Security, engineering, and risk teams aiming to proactively assess and improve cyber resilience  
-- Internal/External red, blue, and purple teams requiring realistic, repeatable adversary emulation  
-- Organizations subject to regulatory or compliance mandates (MITRE ATT&CK, NIST, CIS, PCI DSS, ISO 27001, etc.)
-
-## Documentation
-
-- Research Foundations
-- System Components
-- API Reference
-- Threat Modeling
-- Risk Model
-- Benchmarking
 
 ## Security & Responsible Usage
 

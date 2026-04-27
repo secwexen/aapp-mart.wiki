@@ -73,5 +73,5 @@ See [CONTRIBUTING.md](https://github.com/secwexen/aapp-mart/blob/main/CONTRIBUTI
 
 Copyright © 2026 secwexen.
 
-This project is licensed under the Apache License, Version 2.0.  
+This project is licensed under the Apache-2.0 License.  
 See the [LICENSE](https://github.com/secwexen/aapp-mart/blob/main/LICENSE) file for full details.  

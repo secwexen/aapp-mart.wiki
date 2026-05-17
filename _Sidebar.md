@@ -4,6 +4,7 @@
 - Overview
 - Installation
 - Architecture
+- FAQ
 
 ## Appendices
 - External References

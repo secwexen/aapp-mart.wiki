@@ -1,8 +1,8 @@
 **Copyright © 2026 secwexen. aapp-mart is licensed under the Apache‑2.0 License.**
 
 Maintained by **[secwexen](https://github.com/secwexen)**.  
-Official Website: **https://secwexen.github.io/aapp-mart/**  
-Source code, issue tracking, and discussions are available in the main repository: **https://github.com/secwexen/aapp-mart**
+Official Website: **[Explore Project](https://secwexen.github.io/aapp-mart/)**  
+GitHub Repository: **[Source Code](https://github.com/secwexen/aapp-mart)**
 
 Version: **[v1.1.0](https://github.com/secwexen/aapp-mart/releases/tag/v1.1.0)**
 

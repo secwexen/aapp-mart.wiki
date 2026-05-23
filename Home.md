@@ -25,17 +25,15 @@ The system generates structured attack-path reports, MITRE ATT&CK-mapped insight
 [User Credential] → [Phishing/Exploit] → [Initial Access] → [Lateral Movement] → [Privilege Escalation] → [Critical Asset Compromise]
 ```
 
-## Architecture Overview
+## Architecture
 
-AAPP-MART consists of the following core components:
+The system is architected around three primary subsystems:
 
-- Orchestrator Agent
-- Attacker Agents
-- Defender Agents
-- Prediction Engine
-- Risk Engine
+- **AI-Attack Path Prediction Engine (AAPP)**
+- **Multi-Agent Red Team Simulation Engine (MART)**
+- **Core Orchestration Layer**
 
-These components interact in a feedback loop to continuously refine attack strategies and risk assessments.
+These subsystems operate in a tightly integrated manner through a shared attack graph (knowledge graph), enabling coordinated attack modeling, adversarial simulation, and unified risk analysis across the platform.
 
 ## Quick Start
 

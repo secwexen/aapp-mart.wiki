@@ -8,29 +8,22 @@ Unlike traditional static vulnerability scanners or manual penetration testing, 
 
 The system generates structured attack-path reports, MITRE ATT&CK-mapped insights, and risk scoring outputs to support SOC operations, detection engineering, and continuous security improvement.
 
-## How It Works
+## How it Works
 
-AAPP-MART operates through a multi-layer architecture:
+1. **AAPP** (AI-Autonomous Attack Path Prediction)  
+   Evaluates assets, configurations, permissions, and vulnerabilities to predict probable attacker paths.
 
-1. **Data Ingestion Layer**
+2. **MART** (Multi-Agent Red Team Simulation Engine)  
+   Autonomous agents simulate realistic adversary actions:  
+   Reconnaissance, Exploitation, Lateral Movement, Privilege Escalation, Persistence, Reporting 
 
-   - Collects system, network, and identity data
+3. **Orchestration Engine**  
+   Coordinates AAPP & MART, maintains a global knowledge graph, executes simulations, and produces structured risk reports.
 
-2. **Attack Graph Engine**
-
-   - Builds dynamic attack paths
-
-3. **AI Prediction Engine**
-
-   - Uses ML models to predict likely attacker movements
-
-4. **Multi-Agent Simulation Layer**
-
-   - Autonomous agents simulate attacker strategies
-
-5. **Risk Scoring Engine**
-
-   - Evaluates impact and likelihood of attack paths
+**Example Attack Flow:** 
+```bash
+[User Credential] → [Phishing/Exploit] → [Initial Access] → [Lateral Movement] → [Privilege Escalation] → [Critical Asset Compromise]
+```
 
 ## Architecture Overview
 

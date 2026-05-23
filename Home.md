@@ -35,6 +35,18 @@ The system is architected around three primary subsystems:
 
 These subsystems operate in a tightly integrated manner through a shared attack graph (knowledge graph), enabling coordinated attack modeling, adversarial simulation, and unified risk analysis across the platform.
 
+## Installation
+
+### Supported Operating Systems
+
+- Windows 10 / 11  
+- Linux (Ubuntu 22.04+, Debian 11+)  
+- macOS (Intel and Apple Silicon)
+
+### Requirements
+
+- Python **3.11+**
+
 ## Quick Start
 
 ```bash

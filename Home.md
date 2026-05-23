@@ -8,6 +8,15 @@ Unlike traditional static vulnerability scanners or manual penetration testing, 
 
 The system generates structured attack-path reports, MITRE ATT&CK-mapped insights, and risk scoring outputs to support SOC operations, detection engineering, and continuous security improvement.
 
+## Features
+
+- **AI-Autonomous Attack Path Prediction**
+- **Multi-Agent Red Team Simulation Engine**
+- Graph-based threat modeling and attack graph analysis
+- **MITRE ATT&CK aligned adversary behavior modeling**
+- Risk-based security posture analysis
+- ML-assisted vulnerability prioritization
+
 ## How it Works
 
 1. **AAPP** (AI-Autonomous Attack Path Prediction)  

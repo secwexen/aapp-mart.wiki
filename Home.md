@@ -70,7 +70,35 @@ For full details, refer to the [Quick Start](https://github.com/secwexen/aapp-ma
 
 ## Contributing
 
-See [CONTRIBUTING.md](https://github.com/secwexen/aapp-mart/blob/main/CONTRIBUTING.md) for detailed contribution guidelines.
+Contributions and suggestions are welcome!
+
+### Contributing Workflow (Summary)
+
+- Fork the repository and create a feature or fix branch (e.g. `feature/your-feature`, `fix/bug-name`, `docs/update-readme`, `chore/dependency-update`).
+- Make your changes and add relevant tests.
+- Use clear commit messages (e.g. Conventional Commits: feat:, fix:, docs:, refactor:).
+- Ensure all tests pass (`pytest`) and code style checks (e.g. `make lint`).
+- Open a pull request referencing related issues/discussion when possible.
+- All PRs must pass CI checks before merging.
+
+Please open an issue before submitting major changes or new features.
+
+See [CONTRIBUTING](CONTRIBUTING.md) for detailed contribution guidelines.
+
+## Roadmap
+
+The development of **AAPP-MART** follows a structured roadmap focused on improving attack path prediction, Multi-Red Team Simulation Engine, and security research capabilities.
+
+Planned improvements include:
+
+- improved AI-based attack path prediction
+- expanded MART offensive agents
+- path-aware risk scoring based on simulated attack chains
+- optional visualization layer for simulation outputs
+- plugin ecosystem for custom modules and agents
+- distributed simulation support
+
+For the full roadmap and upcoming features, see [Roadmap](ROADMAP.md).
 
 ## License
 

@@ -34,16 +34,6 @@ The system generates structured attack-path reports, MITRE ATT&CK-mapped insight
 [User Credential] → [Phishing/Exploit] → [Initial Access] → [Lateral Movement] → [Privilege Escalation] → [Critical Asset Compromise]
 ```
 
-## Architecture
-
-The system is architected around three primary subsystems:
-
-- **AI-Attack Path Prediction Engine (AAPP)**
-- **Multi-Agent Red Team Simulation Engine (MART)**
-- **Core Orchestration Layer**
-
-These subsystems operate in a tightly integrated manner through a shared attack graph (knowledge graph), enabling coordinated attack modeling, adversarial simulation, and unified risk analysis across the platform.
-
 ## Installation
 
 ### Supported Operating Systems
